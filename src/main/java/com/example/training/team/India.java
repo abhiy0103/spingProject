@@ -1,8 +1,10 @@
 package com.example.training.team;
 
+import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-//@Component
+@Component
+@Primary
 public class India implements CountryConsole{
 
     public void capital()

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OrderResponse  xmlns="http://example.com/myCourse"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://example.com/myCourse order-details.xsd">
+<OrderDetails>
+    <Name>Jane Doe</Name>
+    <Email>jane.doe@example.com</Email>
+    <Phone>15550100</Phone>
+</OrderDetails>
+</OrderResponse>

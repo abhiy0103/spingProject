@@ -2,7 +2,7 @@ package com.example.training.team;
 
 import org.springframework.stereotype.Component;
 
-//@Component
+@Component
 public class Australia  implements CountryConsole{
 
     public void capital()

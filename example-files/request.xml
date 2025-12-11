@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OrderRequest xmlns="http://example.com/myCourse"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://example.com/myCourse order-details.xsd">
+  <!--<RequestHeader>
+    <RequestId>REQ-20251128-0001</RequestId>
+    <Timestamp>2025-11-28T12:34:56Z</Timestamp>
+    <SourceSystem>web-portal</SourceSystem>
+  </RequestHeader>-->
+
+  <!--<Customer>-->
+    <CustomerId>1234</CustomerId>
+    <!--<Name>Jane Doe</Name>
+    <Email>jane.doe@example.com</Email>
+    <Phone>+1-555-0100</Phone>
+    <Address>
+      <Street>100 Main St</Street>
+      <City>Springfield</City>
+      <State>IL</State>
+      <PostalCode>62701</PostalCode>
+      <Country>US</Country>
+    </Address>-->
+  <!--</Customer>-->
+<!--
+  <Order>
+    <OrderId>ORD-98765</OrderId>
+    <OrderDate>2025-11-28</OrderDate>
+    <Currency>USD</Currency>
+    <Items>
+      <Item line="1">
+        <Sku>ABC-100</Sku>
+        <Description>Widget A</Description>
+        <Quantity>2</Quantity>
+        <UnitPrice>19.99</UnitPrice>
+      </Item>
+      <Item line="2">
+        <Sku>XYZ-200</Sku>
+        <Description>Gadget B</Description>
+        <Quantity>1</Quantity>
+        <UnitPrice>49.50</UnitPrice>
+      </Item>
+    </Items>
+    <Totals>
+      <Subtotal>89.48</Subtotal>
+      <Tax>7.16</Tax>
+      <Shipping>5.00</Shipping>
+      <GrandTotal>101.64</GrandTotal>
+    </Totals>
+    <Notes>Deliver between 9am-5pm</Notes>
+  </Order>-->
+</OrderRequest>

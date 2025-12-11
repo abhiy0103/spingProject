@@ -6,8 +6,17 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class MyController {
+
     @Autowired
     private BusinessServiceLayer businessServiceLayer;
+    public MyController(BusinessServiceLayer businessServiceLayer) {
+        this.businessServiceLayer = businessServiceLayer;
+        System.out.println(" constructor injection");
+    }
+
+
+
+
     public long returnValueFromController()
     {
 

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/myCourse"
+           xmlns="http://example.com/myCourse"
+           elementFormDefault="qualified">
+    <xs:element name="OrderRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="CustomerId" type="xs:int">
+
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:element name="OrderResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="OrderDetails" type="OrderDetails"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:complexType name="OrderDetails">
+        <xs:sequence>
+            <xs:element name="Name" type="xs:string"/>
+            <xs:element name="Email" type="xs:string"/>
+            <xs:element name="Phone" type="xs:int"/>
+
+        </xs:sequence>
+    </xs:complexType>
+    <!--
+
+      &lt;!&ndash; Simple types &ndash;&gt;
+      <xs:simpleType name="CurrencyCode">
+        <xs:restriction base="xs:string">
+          <xs:pattern value="[A-Z]{3}"/>
+        </xs:restriction>
+      </xs:simpleType>
+
+      <xs:simpleType name="PriceType">
+        <xs:restriction base="xs:decimal">
+          <xs:totalDigits value="12"/>
+          <xs:fractionDigits value="2"/>
+          <xs:minInclusive value="0.00"/>
+        </xs:restriction>
+      </xs:simpleType>
+
+      <xs:simpleType name="QuantityType">
+        <xs:restriction base="xs:integer">
+          <xs:minInclusive value="0"/>
+        </xs:restriction>
+      </xs:simpleType>
+
+      <xs:simpleType name="EmailType">
+        <xs:restriction base="xs:string">
+          <xs:pattern value="[^@\s]+@[^@\s]+\.[^@\s]+"/>
+        </xs:restriction>
+      </xs:simpleType>
+
+      <xs:simpleType name="PhoneType">
+        <xs:restriction base="xs:string">
+          <xs:pattern value="\+?[0-9\-\s\(\)]{4,30}"/>
+        </xs:restriction>
+      </xs:simpleType>
+
+      &lt;!&ndash; Complex types &ndash;&gt;
+      <xs:complexType name="RequestHeaderType">
+        <xs:sequence>
+          <xs:element name="RequestId" type="xs:string"/>
+          <xs:element name="Timestamp" type="xs:dateTime"/>
+          <xs:element name="SourceSystem" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      <xs:complexType name="AddressType">
+        <xs:sequence>
+          <xs:element name="Street" type="xs:string"/>
+          <xs:element name="City" type="xs:string"/>
+          <xs:element name="State" type="xs:string" minOccurs="0"/>
+          <xs:element name="PostalCode" type="xs:string"/>
+          <xs:element name="Country" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      <xs:complexType name="CustomerType">
+        <xs:sequence>
+          <xs:element name="CustomerId" type="xs:string"/>
+          <xs:element name="Name" type="xs:string"/>
+          <xs:element name="Email" type="EmailType" minOccurs="0"/>
+          <xs:element name="Phone" type="PhoneType" minOccurs="0"/>
+          <xs:element name="Address" type="AddressType" minOccurs="0"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      <xs:complexType name="ItemType">
+        <xs:sequence>
+          <xs:element name="Sku" type="xs:string"/>
+          <xs:element name="Description" type="xs:string" minOccurs="0"/>
+          <xs:element name="Quantity" type="QuantityType"/>
+          <xs:element name="UnitPrice" type="PriceType"/>
+        </xs:sequence>
+        <xs:attribute name="line" type="xs:positiveInteger" use="required"/>
+      </xs:complexType>
+
+      <xs:complexType name="ItemsType">
+        <xs:sequence>
+          <xs:element name="Item" type="ItemType" minOccurs="1" maxOccurs="unbounded"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      <xs:complexType name="TotalsType">
+        <xs:sequence>
+          <xs:element name="Subtotal" type="PriceType"/>
+          <xs:element name="Tax" type="PriceType" minOccurs="0"/>
+          <xs:element name="Shipping" type="PriceType" minOccurs="0"/>
+          <xs:element name="GrandTotal" type="PriceType"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      <xs:complexType name="OrderType">
+        <xs:sequence>
+          <xs:element name="OrderId" type="xs:string"/>
+          <xs:element name="OrderDate" type="xs:date"/>
+          <xs:element name="Currency" type="CurrencyCode"/>
+          <xs:element name="Items" type="ItemsType"/>
+          <xs:element name="Totals" type="TotalsType"/>
+          <xs:element name="Notes" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+      </xs:complexType>
+
+      &lt;!&ndash; Root element &ndash;&gt;
+      <xs:element name="OrderRequest">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="RequestHeader" type="RequestHeaderType"/>
+            <xs:element name="Customer" type="CustomerType"/>
+            <xs:element name="Order" type="OrderType"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    -->
+
+</xs:schema>
